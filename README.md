@@ -1,6 +1,6 @@
 # Profit Prediction using Machine Learning
 
-![Profit Prediction Banner](https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1350&q=80)
+![Profit Growth Banner](https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=1350&q=80)
 
 ## 🚀 Project Overview
 
